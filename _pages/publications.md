@@ -104,11 +104,17 @@ redirect_from:
 # 👩🏽‍💻 Preprints
 
 
+- **The Coevolution and Coexistence of Humans and AI**  
+  Andrew W. Lo and Chaoyi Zhao.  
+  Working paper. [[arXiv](https://arxiv.org/abs/2611.25393)]
+
+- **Alignment by Socialization: Learning Tradeoffs Under Selection**  
+  Thomas J. Brennan, Andrew W. Lo, and Chaoyi Zhao.  
+  Working paper. [[arXiv](https://arxiv.org/abs/2611.18531)]
 
 - **Adapting the Process of Adaptation: Darwinian, Lamarckian, and Agent-Directed Evolution in AI**  
   Andrew W. Lo and Chaoyi Zhao.  
   Working paper. [[arXiv](https://arxiv.org/abs/2611.07048)]
-  
 
 - **To Diversify or Not to Diversify: When Is a Single Binary Asset Better Than a Portfolio?**  
   Andrew W. Lo, David Weinstock, and Chaoyi Zhao.  
