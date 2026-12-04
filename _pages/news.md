@@ -9,9 +9,10 @@ redirect_from:
 
 # 🔥 News
 
-- **2026.11: Our paper "Adapting the Process of Adaptation: Darwinian, Lamarckian, and Agent-Directed Evolution in AI" is now on [[arXiv](https://arxiv.org/abs/2611.07048)].** Comments and suggestions are welcome.
-  + Evolution has shaped intelligence for billions of years. Artificial intelligence (AI) now raises a striking possibility: intelligence may begin to direct its own evolution. As AI agents become capable of modifying and evaluating their own behavior, how quickly could they improve, and how can that improvement remain safe? We develop a theoretical framework comparing Darwinian, Lamarckian, and agent-directed evolution following environmental change. Darwinian evolution relies on natural selection, Lamarckian evolution adds inherited learning, and agent-directed evolution allows agents to generate and evaluate behavioral variants and choose how extensively to search. When learning is sufficiently effective, these mechanisms exhibit progressively faster adaptation. Generating more variants accelerates adaptation, while optimal search effort depends on learning ability, problem difficulty, and experimentation costs. However, an agent's ability to direct its improvement does not ensure that improvements are evaluated against the intended objective. When the evaluation target is misspecified, additional search accelerates convergence toward the wrong behavior, even as measured performance improves. In recursive self-improvement, such errors may persist across generations, posing challenges for AI safety. Independent evaluation and oversight must keep pace with autonomous AI development. The central challenge is not simply to accelerate the evolution of intelligence, but to preserve humanity's ability to guide its direction, limit its speed, and intervene when necessary.
- 
+- **2026.11: We have released three working papers on AI safety, exploring human–AI coevolution, alignment, and adaptive evolution in AI. Comments and feedback are very welcome!**
+  + The Coevolution and Coexistence of Humans and AI. [[arXiv](https://arxiv.org/abs/2611.25393)]
+  + Alignment by Socialization: Learning Tradeoffs Under Selection. [[arXiv](https://arxiv.org/abs/2611.18531)]
+  + Adapting the Process of Adaptation: Darwinian, Lamarckian, and Agent-Directed Evolution in AI. [[arXiv](https://arxiv.org/abs/2611.07048)]
 
 - **2026.09: 🎉 Our paper "Estimating and Predicting Clinical Trial Outcomes in China" is accepted by** ***<font color="#AC2C1D">Drug Discovery Today</font>*****!**
   + The paper is now published online: [[PDF](/publication/2026_DDT_ChinaDrug.pdf)] [[Appendix](/publication/2026_DDT_ChinaDrug_Appendix.pdf)] [[Journal](https://doi.org/10.1016/j.drudis.2026.104802)].
