@@ -117,7 +117,7 @@ redirect_from:
   Under review. [[arXiv](https://arxiv.org/abs/2611.07048)]
 
 - **Can Registry Revision Histories Improve Point-in-Time Forecasts of Clinical Trial Progression?**  
-  Joonhyuk Cho, Chaoyi Zhao, and Andrew W. Lo.
+  Joonhyuk Cho, Chaoyi Zhao, and Andrew W. Lo.  
   Working paper. [[arXiv](https://arxiv.org/abs/2612.06081)]
   
 - **To Diversify or Not to Diversify: When Is a Single Binary Asset Better Than a Portfolio?**  
